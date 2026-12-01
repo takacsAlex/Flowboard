@@ -1,4 +1,5 @@
-import './loginForm.css'
+import './loginForm.css';
+import { text } from '../../App';
 
 const LoginForm = () => {
     return(
@@ -6,7 +7,7 @@ const LoginForm = () => {
             <div className="container login_form">
                 <div className="row">
                     <div className="col">
-                        <h1 id="signin_heading">Log into your account!</h1>
+                        <h1 id="signin_heading">{text.login.title}</h1>
                     </div>
                 </div>
                 <div className="row">
